@@ -431,3 +431,8 @@ Relevant methodological references:
 ## License
 
 This project is developed for internal research use at Alliance Bioversity International and CIAT. Contact the Bean Breeding Program for collaboration inquiries.
+
+
+## Acknowledgements
+
+- **Sofía Hurtado Ramos** ([@MKBySofihrg](https://github.com/MKBySofihrg)) contributed to improving the seed counting and image processing workflow at CIAT.
