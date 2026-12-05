@@ -11,6 +11,15 @@ Seeds_Pipeline is a modular Python-based image processing pipeline for the morph
 
 Each script is run manually in the numbered order shown below.
 
+### Interpreting the hierarchical clustering outputs
+
+The colour and shape dendrograms show how samples group under two different distance measures. The colour analysis (step 10.1) uses Earth Mover's Distance to compare colour profiles. The shape analysis (step 12) uses normalised Euclidean distances derived from shape descriptors. Step 13 exports both dendrograms as JSON for visualisation.
+
+Read each tree from the leaves towards the root. Samples or groups that merge at a lower height are more similar under that tree's distance measure and linkage method. Compare grouping patterns across the two trees, since their heights use different distance scales. The groups describe similarity in the measured traits and can help identify samples for further comparison.
+
+Step 14 produces a separate clustering result. It combines shape descriptors with morphometric summaries, uses PCA to reduce dimensionality, and produces Ward cluster assignments and PCA plots.
+
+
 ---
 
 ## Pipeline overview
